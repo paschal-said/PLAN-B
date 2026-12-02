@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0D0D0D">
+  <title>About Us | Aetherion Tech Company</title>
+  <meta name="description" content="About Aetherion Tech Company: engineering meets design.">
+  <meta name="keywords" content="Software, Graphic Design, Web Development, Branding">
+  <meta name="author" content="Aetherion Tech Company">
+  <meta property="og:title" content="About Us | Aetherion Tech Company">
+  <meta property="og:description" content="About Aetherion Tech Company: engineering meets design.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="spinner"></div>
+</div>
+
+<header id="header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="aetherion_final_black3.png" alt="Aetherion logo">
+      <h2>Aether<span>ion</span></h2>
+    </a>
+    <nav id="navbar">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html" class="active" aria-current="page">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <button id="menuBtn" aria-label="Open menu">☰</button>
+  </div>
+</header>
+
+<main class="page">
+<section id="about" class="section">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>We combine software engineering with modern design principles to create digital products that are beautiful, fast, secure, and scalable.</p>
+    <div class="stats">
+      <div>
+        <h1 class="counter" data-target="60" data-stat="projects">0</h1>
+        <p>Projects</p>
+      </div>
+      <div>
+        <h1 class="counter" data-target="18" data-stat="team">0</h1>
+        <p>Team Members</p>
+      </div>
+      <div>
+        <h1 class="counter" data-target="98" data-stat="satisfaction">0</h1>
+        <p>Client Satisfaction</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> Aetherion Tech Company. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
